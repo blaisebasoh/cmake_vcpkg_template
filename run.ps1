@@ -11,7 +11,7 @@ cmake --build build
 
 if ($LASTEXITCODE -eq 0) {
     Write-Host "Build Successful! Launching..." -ForegroundColor Green
-    ./build/algo_visualizer.exe
+    ./build/main.exe
 } else {
     Write-Host "Build Failed!" -ForegroundColor Red
 }
